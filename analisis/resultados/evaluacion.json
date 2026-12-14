@@ -1,0 +1,914 @@
+{
+ "resultados": [
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "Umbral estático",
+   "precision": 0.1765704584040747,
+   "exhaustividad": 0.1458625525946704,
+   "f1": 0.1597542242703533,
+   "tfp": 0.00500531492203061,
+   "detectadas": 3,
+   "eventos": 5,
+   "latencias_s": [
+    NaN,
+    NaN,
+    219.0,
+    179.0,
+    226.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 1989,
+   "transmisiones_por_cambio": 78,
+   "observaciones": 97610,
+   "umbral": -48637.65434047714
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "Mahalanobis",
+   "precision": 0.4599109131403118,
+   "exhaustividad": 0.5792426367461431,
+   "f1": 0.5127250155183116,
+   "tfp": 0.00500531492203061,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    104.0,
+    68.0,
+    35.0,
+    47.0,
+    60.0
+   ],
+   "falsas_alarmas": 1,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.015601570558102849,
+   "minutos_falsa_alarma": 0.06666666666666667,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:53",
+     "2026-09-04 10:38:57"
+    ]
+   ],
+   "transmisiones_firmware": 2941,
+   "transmisiones_por_cambio": 118,
+   "observaciones": 97610,
+   "umbral": 7.744010456672865
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "Isolation Forest",
+   "precision": 0.4177671068427371,
+   "exhaustividad": 0.48807854137447404,
+   "f1": 0.4501940491591203,
+   "tfp": 0.00500531492203061,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    180.0,
+    75.0,
+    141.0,
+    73.0,
+    74.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 2155,
+   "transmisiones_por_cambio": 88,
+   "observaciones": 97610,
+   "umbral": 0.7091026472335242
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "One-Class SVM",
+   "precision": 0.4574944071588367,
+   "exhaustividad": 0.573632538569425,
+   "f1": 0.5090230242688238,
+   "tfp": 0.00500531492203061,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    83.0,
+    68.0,
+    35.0,
+    45.0,
+    58.0
+   ],
+   "falsas_alarmas": 1,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.015601570558102849,
+   "minutos_falsa_alarma": 0.75,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:50",
+     "2026-09-04 10:39:35"
+    ]
+   ],
+   "transmisiones_firmware": 3223,
+   "transmisiones_por_cambio": 127,
+   "observaciones": 97610,
+   "umbral": 0.5078009574839193
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "Autocodificador",
+   "precision": 0.4652701212789416,
+   "exhaustividad": 0.5918653576437588,
+   "f1": 0.5209876543209877,
+   "tfp": 0.00500531492203061,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    83.0,
+    68.0,
+    35.0,
+    45.0,
+    58.0
+   ],
+   "falsas_alarmas": 1,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.015601570558102849,
+   "minutos_falsa_alarma": 0.75,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:50",
+     "2026-09-04 10:39:35"
+    ]
+   ],
+   "transmisiones_firmware": 2804,
+   "transmisiones_por_cambio": 112,
+   "observaciones": 97610,
+   "umbral": 2.591791236012847
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "Mahalanobis sin nivel absoluto (4 características)",
+   "precision": 0.46111111111111114,
+   "exhaustividad": 0.5820476858345021,
+   "f1": 0.514569125852449,
+   "tfp": 0.00500531492203061,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    104.0,
+    68.0,
+    35.0,
+    47.0,
+    60.0
+   ],
+   "falsas_alarmas": 1,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.015601570558102849,
+   "minutos_falsa_alarma": 0.06666666666666667,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:53",
+     "2026-09-04 10:38:57"
+    ]
+   ],
+   "transmisiones_firmware": 2833,
+   "transmisiones_por_cambio": 113,
+   "observaciones": 97610,
+   "umbral": 7.323471705656761
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "septiembre",
+   "detector": "Mahalanobis relativa (nivel R/R0 y varianza normalizada)",
+   "precision": 0.42193087008343266,
+   "exhaustividad": 0.4964936886395512,
+   "f1": 0.4561855670103093,
+   "tfp": 0.00500531492203061,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    111.0,
+    70.0,
+    40.0,
+    54.0,
+    63.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 3381,
+   "transmisiones_por_cambio": 133,
+   "observaciones": 97610,
+   "umbral": 9.531154652957047
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "Umbral estático",
+   "precision": 1.0,
+   "exhaustividad": 0.5565031982942431,
+   "f1": 0.715068493150685,
+   "tfp": 0.0,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    273.0,
+    111.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 717,
+   "transmisiones_por_cambio": 24,
+   "observaciones": 92026,
+   "umbral": -48637.65434047714
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "Mahalanobis",
+   "precision": 0.35732647814910024,
+   "exhaustividad": 0.8891257995735607,
+   "f1": 0.5097799511002444,
+   "tfp": 0.008191618336118483,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    57.0,
+    30.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 1752,
+   "transmisiones_por_cambio": 53,
+   "observaciones": 92026,
+   "umbral": 7.744010456672865
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "Isolation Forest",
+   "precision": 0.8301886792452831,
+   "exhaustividad": 0.8443496801705757,
+   "f1": 0.8372093023255813,
+   "tfp": 0.0008846947803007962,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    57.0,
+    30.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 1251,
+   "transmisiones_por_cambio": 40,
+   "observaciones": 92026,
+   "umbral": 0.7091026472335242
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "One-Class SVM",
+   "precision": 0.2111650485436893,
+   "exhaustividad": 0.9275053304904051,
+   "f1": 0.3440094899169632,
+   "tfp": 0.01774850639492338,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    52.0,
+    30.0
+   ],
+   "falsas_alarmas": 4,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.09076755312108013,
+   "minutos_falsa_alarma": 37.666666666666664,
+   "episodios_falsos": [
+    [
+     "2026-08-22 10:53:34",
+     "2026-08-22 11:15:34"
+    ],
+    [
+     "2026-08-22 12:01:20",
+     "2026-08-22 12:11:49"
+    ],
+    [
+     "2026-08-22 12:58:21",
+     "2026-08-22 12:59:26"
+    ],
+    [
+     "2026-08-23 11:26:39",
+     "2026-08-23 11:30:45"
+    ]
+   ],
+   "transmisiones_firmware": 3473,
+   "transmisiones_por_cambio": 104,
+   "observaciones": 92026,
+   "umbral": 0.5078009574839193
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "Autocodificador",
+   "precision": 0.46983758700696054,
+   "exhaustividad": 0.8635394456289979,
+   "f1": 0.608564988730278,
+   "tfp": 0.004991426106141529,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    49.0,
+    30.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 1604,
+   "transmisiones_por_cambio": 49,
+   "observaciones": 92026,
+   "umbral": 2.591791236012847
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "Mahalanobis sin nivel absoluto (4 características)",
+   "precision": 0.35374149659863946,
+   "exhaustividad": 0.8869936034115139,
+   "f1": 0.505775075987842,
+   "tfp": 0.008300839913933397,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    57.0,
+    30.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 1743,
+   "transmisiones_por_cambio": 53,
+   "observaciones": 92026,
+   "umbral": 7.323471705656761
+  },
+  {
+   "entrenamiento": "septiembre",
+   "evaluacion": "agosto",
+   "detector": "Mahalanobis relativa (nivel R/R0 y varianza normalizada)",
+   "precision": 0.4124872057318321,
+   "exhaustividad": 0.8592750533049041,
+   "f1": 0.5573997233748271,
+   "tfp": 0.006269318566576013,
+   "detectadas": 2,
+   "eventos": 2,
+   "latencias_s": [
+    62.0,
+    32.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 44.06861111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 1655,
+   "transmisiones_por_cambio": 51,
+   "observaciones": 92026,
+   "umbral": 9.531154652957047
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "Umbral estático",
+   "precision": 0.3081123244929797,
+   "exhaustividad": 0.5539971949509116,
+   "f1": 0.39598997493734334,
+   "tfp": 0.009154050176992064,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    180.0,
+    96.0,
+    177.0,
+    161.0,
+    178.0
+   ],
+   "falsas_alarmas": 0,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.0,
+   "minutos_falsa_alarma": 0.0,
+   "episodios_falsos": [],
+   "transmisiones_firmware": 3775,
+   "transmisiones_por_cambio": 149,
+   "observaciones": 97610,
+   "umbral": -81974.5278478172
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "Mahalanobis",
+   "precision": 0.10801198053163609,
+   "exhaustividad": 0.8092566619915849,
+   "f1": 0.19058629232039637,
+   "tfp": 0.04917592907933166,
+   "detectadas": 4,
+   "eventos": 5,
+   "latencias_s": [
+    78.0,
+    66.0,
+    30.0,
+    26.0,
+    NaN
+   ],
+   "falsas_alarmas": 11,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.17161727613913133,
+   "minutos_falsa_alarma": 592.8833333333333,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:48",
+     "2026-09-04 10:40:34"
+    ],
+    [
+     "2026-09-04 13:29:43",
+     "2026-09-04 13:29:47"
+    ],
+    [
+     "2026-09-05 17:41:01",
+     "2026-09-05 17:48:35"
+    ],
+    [
+     "2026-09-05 18:13:34",
+     "2026-09-05 18:14:47"
+    ],
+    [
+     "2026-09-05 18:39:20",
+     "2026-09-05 18:42:45"
+    ],
+    [
+     "2026-09-05 19:27:26",
+     "2026-09-05 19:29:32"
+    ],
+    [
+     "2026-09-05 20:08:37",
+     "2026-09-05 20:21:44"
+    ],
+    [
+     "2026-09-06 01:40:28",
+     "2026-09-06 01:40:33"
+    ],
+    [
+     "2026-09-06 02:42:17",
+     "2026-09-06 02:50:01"
+    ],
+    [
+     "2026-09-06 03:54:00",
+     "2026-09-06 08:55:08"
+    ],
+    [
+     "2026-09-06 11:03:58",
+     "2026-09-06 15:18:39"
+    ]
+   ],
+   "transmisiones_firmware": 18120,
+   "transmisiones_por_cambio": 714,
+   "observaciones": 97610,
+   "umbral": 9.53188016282131
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "Isolation Forest",
+   "precision": 0.08995151312489551,
+   "exhaustividad": 0.7545582047685835,
+   "f1": 0.16074096205557217,
+   "tfp": 0.056173049733221875,
+   "detectadas": 4,
+   "eventos": 5,
+   "latencias_s": [
+    102.0,
+    87.0,
+    35.0,
+    -114.0,
+    NaN
+   ],
+   "falsas_alarmas": 16,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.24962512892964558,
+   "minutos_falsa_alarma": 359.81666666666666,
+   "episodios_falsos": [
+    [
+     "2026-09-04 13:29:47",
+     "2026-09-04 13:30:32"
+    ],
+    [
+     "2026-09-04 14:14:09",
+     "2026-09-04 14:15:16"
+    ],
+    [
+     "2026-09-05 10:07:22",
+     "2026-09-05 10:07:58"
+    ],
+    [
+     "2026-09-05 12:20:14",
+     "2026-09-05 12:23:13"
+    ],
+    [
+     "2026-09-05 16:20:29",
+     "2026-09-05 16:21:54"
+    ],
+    [
+     "2026-09-05 18:05:32",
+     "2026-09-05 18:05:32"
+    ],
+    [
+     "2026-09-05 18:30:30",
+     "2026-09-05 18:43:23"
+    ],
+    [
+     "2026-09-06 01:40:19",
+     "2026-09-06 01:52:27"
+    ],
+    [
+     "2026-09-06 02:56:14",
+     "2026-09-06 02:58:15"
+    ],
+    [
+     "2026-09-06 03:53:48",
+     "2026-09-06 04:09:03"
+    ],
+    [
+     "2026-09-06 04:56:27",
+     "2026-09-06 05:53:20"
+    ],
+    [
+     "2026-09-06 06:59:51",
+     "2026-09-06 07:00:57"
+    ],
+    [
+     "2026-09-06 08:07:51",
+     "2026-09-06 08:08:17"
+    ],
+    [
+     "2026-09-06 08:37:52",
+     "2026-09-06 08:39:17"
+    ],
+    [
+     "2026-09-06 10:45:48",
+     "2026-09-06 10:56:36"
+    ],
+    [
+     "2026-09-06 11:18:37",
+     "2026-09-06 15:18:39"
+    ]
+   ],
+   "transmisiones_firmware": 11649,
+   "transmisiones_por_cambio": 470,
+   "observaciones": 97610,
+   "umbral": 0.7151182647298256
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "One-Class SVM",
+   "precision": 0.016807976329595464,
+   "exhaustividad": 0.9481065918653576,
+   "f1": 0.033030391869442,
+   "tfp": 0.4080931298182606,
+   "detectadas": 1,
+   "eventos": 5,
+   "latencias_s": [
+    NaN,
+    61.0,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "falsas_alarmas": 10,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.15601570558102848,
+   "minutos_falsa_alarma": 2471.3166666666666,
+   "episodios_falsos": [
+    [
+     "2026-09-04 04:07:45",
+     "2026-09-04 04:08:52"
+    ],
+    [
+     "2026-09-04 04:19:11",
+     "2026-09-04 04:38:41"
+    ],
+    [
+     "2026-09-04 05:21:12",
+     "2026-09-04 06:12:34"
+    ],
+    [
+     "2026-09-04 06:32:47",
+     "2026-09-04 06:40:14"
+    ],
+    [
+     "2026-09-04 07:38:09",
+     "2026-09-04 07:38:14"
+    ],
+    [
+     "2026-09-04 08:46:49",
+     "2026-09-04 08:47:15"
+    ],
+    [
+     "2026-09-04 09:28:12",
+     "2026-09-04 09:41:57"
+    ],
+    [
+     "2026-09-04 10:18:04",
+     "2026-09-04 20:39:50"
+    ],
+    [
+     "2026-09-05 04:34:43",
+     "2026-09-05 04:37:26"
+    ],
+    [
+     "2026-09-05 10:05:31",
+     "2026-09-06 15:18:39"
+    ]
+   ],
+   "transmisiones_firmware": 62842,
+   "transmisiones_por_cambio": 2452,
+   "observaciones": 97610,
+   "umbral": 0.3265390712884568
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "Autocodificador",
+   "precision": 0.09209083790133124,
+   "exhaustividad": 0.8246844319775596,
+   "f1": 0.16568047337278108,
+   "tfp": 0.059826413614456585,
+   "detectadas": 2,
+   "eventos": 5,
+   "latencias_s": [
+    76.0,
+    61.0,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "falsas_alarmas": 25,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.3900392639525712,
+   "minutos_falsa_alarma": 975.7666666666667,
+   "episodios_falsos": [
+    [
+     "2026-09-04 05:38:20",
+     "2026-09-04 05:38:25"
+    ],
+    [
+     "2026-09-04 10:32:01",
+     "2026-09-04 10:41:45"
+    ],
+    [
+     "2026-09-04 11:30:51",
+     "2026-09-04 11:31:19"
+    ],
+    [
+     "2026-09-04 13:29:36",
+     "2026-09-04 13:36:41"
+    ],
+    [
+     "2026-09-04 14:14:05",
+     "2026-09-04 14:15:11"
+    ],
+    [
+     "2026-09-05 04:34:57",
+     "2026-09-05 04:35:42"
+    ],
+    [
+     "2026-09-05 10:07:22",
+     "2026-09-05 10:13:57"
+    ],
+    [
+     "2026-09-05 10:52:15",
+     "2026-09-05 10:53:09"
+    ],
+    [
+     "2026-09-05 11:28:49",
+     "2026-09-05 11:30:14"
+    ],
+    [
+     "2026-09-05 12:20:25",
+     "2026-09-05 12:22:40"
+    ],
+    [
+     "2026-09-05 12:41:07",
+     "2026-09-05 14:58:01"
+    ],
+    [
+     "2026-09-05 15:21:54",
+     "2026-09-05 15:27:30"
+    ],
+    [
+     "2026-09-05 16:20:32",
+     "2026-09-05 16:26:38"
+    ],
+    [
+     "2026-09-05 16:55:43",
+     "2026-09-05 16:56:18"
+    ],
+    [
+     "2026-09-05 17:27:37",
+     "2026-09-05 17:28:44"
+    ],
+    [
+     "2026-09-05 17:39:22",
+     "2026-09-05 18:54:06"
+    ],
+    [
+     "2026-09-05 19:27:22",
+     "2026-09-05 19:32:08"
+    ],
+    [
+     "2026-09-05 20:08:32",
+     "2026-09-05 20:26:42"
+    ],
+    [
+     "2026-09-06 00:07:51",
+     "2026-09-06 02:21:43"
+    ],
+    [
+     "2026-09-06 02:40:00",
+     "2026-09-06 03:16:55"
+    ],
+    [
+     "2026-09-06 03:35:31",
+     "2026-09-06 03:39:16"
+    ],
+    [
+     "2026-09-06 03:51:21",
+     "2026-09-06 07:52:34"
+    ],
+    [
+     "2026-09-06 08:07:53",
+     "2026-09-06 08:15:39"
+    ],
+    [
+     "2026-09-06 08:37:55",
+     "2026-09-06 08:39:01"
+    ],
+    [
+     "2026-09-06 10:45:50",
+     "2026-09-06 15:18:39"
+    ]
+   ],
+   "transmisiones_firmware": 24614,
+   "transmisiones_por_cambio": 985,
+   "observaciones": 97610,
+   "umbral": 1.9739477717713907
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "Mahalanobis sin nivel absoluto (4 características)",
+   "precision": 0.17342615012106538,
+   "exhaustividad": 0.8036465638148668,
+   "f1": 0.2852875280059747,
+   "tfp": 0.02818456711766102,
+   "detectadas": 4,
+   "eventos": 5,
+   "latencias_s": [
+    78.0,
+    66.0,
+    30.0,
+    35.0,
+    NaN
+   ],
+   "falsas_alarmas": 9,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.14041413502292563,
+   "minutos_falsa_alarma": 274.0,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:48",
+     "2026-09-04 10:40:34"
+    ],
+    [
+     "2026-09-05 17:41:13",
+     "2026-09-05 17:45:02"
+    ],
+    [
+     "2026-09-05 18:39:22",
+     "2026-09-05 18:42:08"
+    ],
+    [
+     "2026-09-05 19:27:26",
+     "2026-09-05 19:29:32"
+    ],
+    [
+     "2026-09-05 20:08:37",
+     "2026-09-05 20:21:44"
+    ],
+    [
+     "2026-09-06 04:56:15",
+     "2026-09-06 05:08:11"
+    ],
+    [
+     "2026-09-06 06:59:55",
+     "2026-09-06 07:00:00"
+    ],
+    [
+     "2026-09-06 08:07:56",
+     "2026-09-06 08:08:22"
+    ],
+    [
+     "2026-09-06 11:04:00",
+     "2026-09-06 15:01:59"
+    ]
+   ],
+   "transmisiones_firmware": 9702,
+   "transmisiones_por_cambio": 390,
+   "observaciones": 97610,
+   "umbral": 9.515858412705214
+  },
+  {
+   "entrenamiento": "agosto",
+   "evaluacion": "septiembre",
+   "detector": "Mahalanobis relativa (nivel R/R0 y varianza normalizada)",
+   "precision": 0.29339039467427486,
+   "exhaustividad": 0.8653576437587658,
+   "f1": 0.4382102272727273,
+   "tfp": 0.015335872111623683,
+   "detectadas": 5,
+   "eventos": 5,
+   "latencias_s": [
+    81.0,
+    66.0,
+    33.0,
+    45.0,
+    58.0
+   ],
+   "falsas_alarmas": 5,
+   "horas": 64.09611111111111,
+   "fa_por_hora": 0.07800785279051424,
+   "minutos_falsa_alarma": 17.183333333333334,
+   "episodios_falsos": [
+    [
+     "2026-09-04 10:38:50",
+     "2026-09-04 10:40:15"
+    ],
+    [
+     "2026-09-05 18:39:29",
+     "2026-09-05 18:39:55"
+    ],
+    [
+     "2026-09-05 19:27:31",
+     "2026-09-05 19:29:36"
+    ],
+    [
+     "2026-09-05 20:08:39",
+     "2026-09-05 20:20:07"
+    ],
+    [
+     "2026-09-06 11:21:06",
+     "2026-09-06 11:22:53"
+    ]
+   ],
+   "transmisiones_firmware": 5281,
+   "transmisiones_por_cambio": 213,
+   "observaciones": 97610,
+   "umbral": 9.609274537760951
+  }
+ ],
+ "costos": {
+  "Umbral estático": {
+   "n_parametros": 1
+  },
+  "Mahalanobis": {
+   "n_parametros": 41
+  },
+  "Isolation Forest": {
+   "n_nodos": 8500
+  },
+  "One-Class SVM": {
+   "n_vectores": 189
+  },
+  "Autocodificador": {
+   "n_parametros": 38
+  }
+ }
+}
