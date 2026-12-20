@@ -25,7 +25,7 @@ gas y drones equipados con cámara térmica. Este repositorio contiene la capa t
 | `firmware/src/pasarela_recoleccion/` | Gateway del modo de registro. |
 | `datos/crudos/` | Registros CSV de las campañas (ver `datos/README.md`). |
 | `analisis/ignisedge/` | Paquete Python: datos y etiquetas, características, detectores, lógica de decisión, métricas y tiempo en el aire LoRa. |
-| `analisis/01..05_*.py` | Programas que generan el modelo, las tablas y las figuras de la memoria. |
+| `analisis/01..06_*.py` | Programas que generan el modelo, las tablas y las figuras de la memoria. |
 | `analisis/resultados/`, `analisis/figuras/` | Resultados y figuras ya generados. |
 | `pruebas/sil/` | Prueba *software-in-the-loop*: compila el firmware real en el computador y lo compara con Python. |
 | `servidor/` | `logger_ignisedge.py` (modo de registro) y `monitor_alertas.py` (modo de detección). |
@@ -60,9 +60,10 @@ Uso de memoria (`pio run`, espressif32 8.0.0):
 pip install -r requirements.txt
 python analisis/01_exportar_modelo.py   # reproduce firmware/src/sensor_inferencia/mahalanobis_model.h
 python analisis/02_evaluar.py           # protocolos P1-P3, cinco detectores y variantes (Tablas 4.4 a 4.7)
-python analisis/03_estadisticas.py      # estadísticas de las campañas, quemas y enlace LoRa (Tablas 4.2, 4.3 y 4.10)
+python analisis/03_estadisticas.py      # estadísticas de las campañas, quemas y enlace LoRa (Tablas 4.2, 4.3 y 4.12)
 python analisis/04_figuras.py           # Figuras 4.1 a 4.5
-python analisis/05_diagramas.py         # Figuras 3.1 a 3.3 (requiere Graphviz: comando dot)
+python analisis/05_diagramas.py         # Figuras 3.1, 3.2 y 3.5 (requiere Graphviz: comando dot)
+python analisis/06_analisis_complementario.py  # cortes, presión, correlación, sensibilidad y ablación (Tablas 3.5, 4.8 y 4.9)
 python pruebas/sil/comparar.py          # verificación SIL (requiere g++); termina con error si la concordancia < 99,9 %
 ```
 
