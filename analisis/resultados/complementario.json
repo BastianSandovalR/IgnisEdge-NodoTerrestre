@@ -1,0 +1,669 @@
+{
+ "cortes": {
+  "agosto": {
+   "n": 202,
+   "total_min": 67.01666666666667,
+   "perdido_min": 61.34781487410117,
+   "mediana_s": 20.0,
+   "p90_s": 21.0,
+   "max_s": 87.0,
+   "mayores_60s": 1,
+   "fraccion_tiempo": 0.02534493952133929,
+   "por_hora_del_dia": {
+    "12": 2,
+    "13": 18,
+    "14": 72,
+    "15": 63,
+    "16": 29,
+    "17": 18
+   },
+   "dentro_15min_de_quema": 15
+  },
+  "septiembre": {
+   "n": 0,
+   "total_min": 0.0,
+   "perdido_min": 0.0,
+   "mediana_s": 0.0,
+   "p90_s": 0.0,
+   "max_s": 0.0,
+   "mayores_60s": 0,
+   "fraccion_tiempo": 0.0,
+   "por_hora_del_dia": {},
+   "dentro_15min_de_quema": 0
+  }
+ },
+ "presion": {
+  "agosto": {
+   "min": 1000.63,
+   "max": 1006.37,
+   "max_cambio_10min_hPa": 0.31971910112361,
+   "corr_gas": -0.5796455335575806,
+   "corr_gas_quemas": 0.000974077049516413
+  },
+  "septiembre": {
+   "min": 996.41,
+   "max": 1013.03,
+   "max_cambio_10min_hPa": 0.24168342099528672,
+   "corr_gas": -0.584567016297804,
+   "corr_gas_quemas": 0.06472666530390114
+  }
+ },
+ "correlacion": {
+  "agosto": {
+   "matriz": [
+    [
+     1.0,
+     0.05,
+     -0.067,
+     -0.032,
+     -0.028
+    ],
+    [
+     0.05,
+     1.0,
+     -0.765,
+     -0.395,
+     -0.31
+    ],
+    [
+     -0.067,
+     -0.765,
+     1.0,
+     0.063,
+     0.114
+    ],
+    [
+     -0.032,
+     -0.395,
+     0.063,
+     1.0,
+     0.614
+    ],
+    [
+     -0.028,
+     -0.31,
+     0.114,
+     0.614,
+     1.0
+    ]
+   ],
+   "cond": 13.401871153843233,
+   "autovalor_min": 0.16115506263420545,
+   "mu_max_abs": 4.768149424413267e-16,
+   "dif_pinv_inv": 3.1086244689504383e-15
+  },
+  "septiembre": {
+   "matriz": [
+    [
+     1.0,
+     -0.055,
+     -0.071,
+     -0.072,
+     0.039
+    ],
+    [
+     -0.055,
+     1.0,
+     -0.496,
+     -0.081,
+     0.028
+    ],
+    [
+     -0.071,
+     -0.496,
+     1.0,
+     -0.193,
+     -0.082
+    ],
+    [
+     -0.072,
+     -0.081,
+     -0.193,
+     1.0,
+     -0.026
+    ],
+    [
+     0.039,
+     0.028,
+     -0.082,
+     -0.026,
+     1.0
+    ]
+   ],
+   "cond": 3.672432958435186,
+   "autovalor_min": 0.4139110456531836,
+   "mu_max_abs": 4.880824431323185e-16,
+   "dif_pinv_inv": 1.7763568394002505e-15
+  }
+ },
+ "recuperacion": {
+  "agosto": {
+   "obs_recuperacion_30min": 1965,
+   "obs_vehiculo": 0,
+   "obs_normales": 91557
+  },
+  "septiembre": {
+   "obs_recuperacion_30min": 3805,
+   "obs_vehiculo": 254,
+   "obs_normales": 96897
+  }
+ },
+ "sensibilidad": [
+  {
+   "variante": "Configuración del firmware",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.1,
+    "lat_min": 35.0,
+    "lat_max": 104.0,
+    "transmisiones": 2941
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 57.0,
+    "transmisiones": 1752
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 11,
+    "min_falsa": 592.9,
+    "lat_min": 26.0,
+    "lat_max": 78.0,
+    "transmisiones": 18120
+   }
+  },
+  {
+   "variante": "k = 5",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 35.0,
+    "lat_max": 104.0,
+    "transmisiones": 2885
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 28.0,
+    "lat_max": 57.0,
+    "transmisiones": 1785
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 9,
+    "min_falsa": 609.6,
+    "lat_min": 26.0,
+    "lat_max": 76.0,
+    "transmisiones": 18391
+   }
+  },
+  {
+   "variante": "k = 20",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 2.1,
+    "lat_min": 35.0,
+    "lat_max": 107.0,
+    "transmisiones": 3392
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 32.0,
+    "lat_max": 57.0,
+    "transmisiones": 1835
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 8,
+    "min_falsa": 538.9,
+    "lat_min": 30.0,
+    "lat_max": 81.0,
+    "transmisiones": 16562
+   }
+  },
+  {
+   "variante": "n = 5",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.4,
+    "lat_min": 33.0,
+    "lat_max": 104.0,
+    "transmisiones": 3086
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 28.0,
+    "lat_max": 55.0,
+    "transmisiones": 1780
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 9,
+    "min_falsa": 579.1,
+    "lat_min": 28.0,
+    "lat_max": 74.0,
+    "transmisiones": 17812
+   }
+  },
+  {
+   "variante": "n = 20",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 1.1,
+    "lat_min": 40.0,
+    "lat_max": 104.0,
+    "transmisiones": 3113
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 32.0,
+    "lat_max": 55.0,
+    "transmisiones": 1818
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 9,
+    "min_falsa": 562.0,
+    "lat_min": 26.0,
+    "lat_max": 81.0,
+    "transmisiones": 17086
+   }
+  },
+  {
+   "variante": "α (gas) = 0.05",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 1.8,
+    "lat_min": 37.0,
+    "lat_max": 107.0,
+    "transmisiones": 3504
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 32.0,
+    "lat_max": 55.0,
+    "transmisiones": 1827
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 15,
+    "min_falsa": 441.1,
+    "lat_min": 21.0,
+    "lat_max": 83.0,
+    "transmisiones": 14168
+   }
+  },
+  {
+   "variante": "α (gas) = 0.2",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 35.0,
+    "lat_max": 102.0,
+    "transmisiones": 2566
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 57.0,
+    "transmisiones": 1734
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 8,
+    "min_falsa": 618.2,
+    "lat_min": 28.0,
+    "lat_max": 74.0,
+    "transmisiones": 18539
+   }
+  },
+  {
+   "variante": "α (T y HR) = 0.005",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.1,
+    "lat_min": 35.0,
+    "lat_max": 104.0,
+    "transmisiones": 2950
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 1,
+    "min_falsa": 0.5,
+    "lat_min": 30.0,
+    "lat_max": 57.0,
+    "transmisiones": 2111
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 10,
+    "min_falsa": 590.8,
+    "lat_min": 26.0,
+    "lat_max": 78.0,
+    "transmisiones": 18074
+   }
+  },
+  {
+   "variante": "α (T y HR) = 0.02",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.1,
+    "lat_min": 35.0,
+    "lat_max": 104.0,
+    "transmisiones": 3001
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 57.0,
+    "transmisiones": 1531
+   },
+   "P3": {
+    "detectadas": 3,
+    "eventos": 5,
+    "falsas": 10,
+    "min_falsa": 919.8,
+    "lat_min": 30.0,
+    "lat_max": 76.0,
+    "transmisiones": 24464
+   }
+  },
+  {
+   "variante": "Percentil 99.0",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 3,
+    "min_falsa": 13.6,
+    "lat_min": 35.0,
+    "lat_max": 85.0,
+    "transmisiones": 4248
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 50.0,
+    "transmisiones": 1988
+   },
+   "P3": {
+    "detectadas": 2,
+    "eventos": 5,
+    "falsas": 12,
+    "min_falsa": 1434.6,
+    "lat_min": 63.0,
+    "lat_max": 76.0,
+    "transmisiones": 36737
+   }
+  },
+  {
+   "variante": "Percentil 99.9",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 37.0,
+    "lat_max": 111.0,
+    "transmisiones": 885
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 43.0,
+    "lat_max": 229.0,
+    "transmisiones": 1155
+   },
+   "P3": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.8,
+    "lat_min": 33.0,
+    "lat_max": 83.0,
+    "transmisiones": 3494
+   }
+  }
+ ],
+ "ablacion": [
+  {
+   "variante": "Filtro e integrador (firmware)",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.1,
+    "lat_min": 35.0,
+    "lat_max": 104.0,
+    "transmisiones": 2941
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 57.0,
+    "transmisiones": 1752
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 11,
+    "min_falsa": 592.9,
+    "lat_min": 26.0,
+    "lat_max": 78.0,
+    "transmisiones": 18120
+   }
+  },
+  {
+   "variante": "Sin filtro asimétrico",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 2,
+    "min_falsa": 14.5,
+    "lat_min": 35.0,
+    "lat_max": 104.0,
+    "transmisiones": 6472
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 1,
+    "min_falsa": 19.1,
+    "lat_min": 30.0,
+    "lat_max": 57.0,
+    "transmisiones": 8075
+   },
+   "P3": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 11,
+    "min_falsa": 760.5,
+    "lat_min": 26.0,
+    "lat_max": 78.0,
+    "transmisiones": 28625
+   }
+  },
+  {
+   "variante": "Sin integrador (alarma en cada excedencia filtrada)",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 3,
+    "min_falsa": 2.1,
+    "lat_min": -3.0,
+    "lat_max": 66.0,
+    "transmisiones": 898
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 1,
+    "min_falsa": 0.5,
+    "lat_min": 2.0,
+    "lat_max": 3.0,
+    "transmisiones": 497
+   },
+   "P3": {
+    "detectadas": 3,
+    "eventos": 5,
+    "falsas": 34,
+    "min_falsa": 569.8,
+    "lat_min": -8.0,
+    "lat_max": 40.0,
+    "transmisiones": 5622
+   }
+  },
+  {
+   "variante": "Sin filtro ni integrador",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 6,
+    "min_falsa": 7.1,
+    "lat_min": -3.0,
+    "lat_max": 66.0,
+    "transmisiones": 1782
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 1,
+    "min_falsa": 5.4,
+    "lat_min": 2.0,
+    "lat_max": 3.0,
+    "transmisiones": 1998
+   },
+   "P3": {
+    "detectadas": 2,
+    "eventos": 5,
+    "falsas": 35,
+    "min_falsa": 774.4,
+    "lat_min": 28.0,
+    "lat_max": 40.0,
+    "transmisiones": 10447
+   }
+  },
+  {
+   "variante": "Sin ΔT ni ΔH (3 características)",
+   "P1": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.4,
+    "lat_min": 35.0,
+    "lat_max": 100.0,
+    "transmisiones": 3132
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 54.0,
+    "transmisiones": 1074
+   },
+   "P3": {
+    "detectadas": 2,
+    "eventos": 5,
+    "falsas": 10,
+    "min_falsa": 1807.7,
+    "lat_min": 58.0,
+    "lat_max": 76.0,
+    "transmisiones": 45378
+   }
+  },
+  {
+   "variante": "Umbral estático sin filtro ni integrador",
+   "P1": {
+    "detectadas": 4,
+    "eventos": 5,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 142.0,
+    "lat_max": 245.0,
+    "transmisiones": 1173
+   },
+   "P2": {
+    "detectadas": 2,
+    "eventos": 2,
+    "falsas": 0,
+    "min_falsa": 0.0,
+    "lat_min": 30.0,
+    "lat_max": 237.0,
+    "transmisiones": 519
+   },
+   "P3": {
+    "detectadas": 5,
+    "eventos": 5,
+    "falsas": 1,
+    "min_falsa": 0.5,
+    "lat_min": 51.0,
+    "lat_max": 139.0,
+    "transmisiones": 2557
+   }
+  }
+ ],
+ "filtro_P1": {
+  "excedencias": 485,
+  "eliminadas_por_filtro": 318
+ }
+}
