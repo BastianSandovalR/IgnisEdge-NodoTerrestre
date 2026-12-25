@@ -18,14 +18,15 @@ gas y drones equipados con cámara térmica. Este repositorio contiene la capa t
 
 | Carpeta | Contenido |
 |---|---|
-| `firmware/` | Proyecto PlatformIO con los cuatro programas y las versiones de bibliotecas fijadas. |
+| `firmware/` | Proyecto PlatformIO con los cuatro programas, sus versiones con medición de tiempos y las versiones de bibliotecas fijadas. |
 | `firmware/src/sensor_inferencia/` | Nodo sensor con el detector (`mahalanobis_model.h` contiene el modelo). |
 | `firmware/src/pasarela_inferencia/` | Gateway del modo de detección (salida JSON). |
 | `firmware/src/sensor_recoleccion/` | Nodo sensor del modo de registro (transmite cada lectura cruda). |
 | `firmware/src/pasarela_recoleccion/` | Gateway del modo de registro. |
+| `firmware/src/*_medicion/` | Copias de los programas del nodo sensor que miden con `micros()` el período del ciclo y el tiempo de cada etapa, sin cambiar su lógica. |
 | `datos/crudos/` | Registros CSV de las campañas (ver `datos/README.md`). |
 | `analisis/ignisedge/` | Paquete Python: datos y etiquetas, características, detectores, lógica de decisión, métricas y tiempo en el aire LoRa. |
-| `analisis/01..06_*.py` | Programas que generan el modelo, las tablas y las figuras de la memoria. |
+| `analisis/01..08_*.py` | Programas que generan el modelo, las tablas y las figuras de la memoria. |
 | `analisis/resultados/`, `analisis/figuras/` | Resultados y figuras ya generados. |
 | `pruebas/sil/` | Prueba *software-in-the-loop*: compila el firmware real en el computador y lo compara con Python. |
 | `servidor/` | `logger_ignisedge.py` (modo de registro) y `monitor_alertas.py` (modo de detección). |
@@ -39,6 +40,7 @@ Requiere [PlatformIO](https://platformio.org).
 cd firmware
 pio run -e sensor_inferencia -t upload      # nodo sensor con detector
 pio run -e pasarela_inferencia -t upload    # gateway (alertas en JSON)
+pio run -e sensor_inferencia_medicion -t upload   # nodo sensor con detector y medición de tiempos (micros())
 pio device monitor -b 115200
 ```
 
@@ -59,11 +61,13 @@ Uso de memoria (`pio run`, espressif32 8.0.0):
 ```bash
 pip install -r requirements.txt
 python analisis/01_exportar_modelo.py   # reproduce firmware/src/sensor_inferencia/mahalanobis_model.h
-python analisis/02_evaluar.py           # protocolos P1-P3, cinco detectores y variantes (Tablas 4.4 a 4.7)
-python analisis/03_estadisticas.py      # estadísticas de las campañas, quemas y enlace LoRa (Tablas 4.2, 4.3 y 4.12)
+python analisis/02_evaluar.py           # protocolos P1-P3, cinco detectores y variantes (Tablas 4.4 y 4.6 a 4.8)
+python analisis/03_estadisticas.py      # estadísticas de las campañas, quemas y enlace LoRa (Tablas 4.2, 4.3 y 4.13)
 python analisis/04_figuras.py           # Figuras 4.1 a 4.5
 python analisis/05_diagramas.py         # Figuras 3.1, 3.2 y 3.5 (requiere Graphviz: comando dot)
-python analisis/06_analisis_complementario.py  # cortes, presión, correlación, sensibilidad y ablación (Tablas 3.5, 4.8 y 4.9)
+python analisis/06_analisis_complementario.py  # cortes, presión, correlación, sensibilidad y ablación (Tablas 3.5, 4.9 y 4.10)
+python analisis/07_duracion_alarmas.py         # duración de la alarma por quema y efecto de acotar el acumulador (Tabla 4.5)
+python analisis/08_tiempos_firmware.py registro.txt  # período del ciclo y tiempo de inferencia medidos en el hardware
 python pruebas/sil/comparar.py          # verificación SIL (requiere g++); termina con error si la concordancia < 99,9 %
 ```
 

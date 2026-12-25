@@ -1,0 +1,620 @@
+{
+  "P1": {
+    "sin_tope": {
+      "quemas": [
+        {
+          "quema": "S1",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 14:40:14",
+          "fin_alarma": "2026-09-04 14:48:40",
+          "duracion_quema_min": 9.0,
+          "duracion_alarma_min": 8.4,
+          "despues_de_quema_min": 1.2,
+          "b_max": 54.8,
+          "ciclos_alarma": 215,
+          "minutos_en_alarma": 8.5,
+          "reingresos": 0
+        },
+        {
+          "quema": "S2",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 20:52:08",
+          "fin_alarma": "2026-09-04 21:02:34",
+          "duracion_quema_min": 7.0,
+          "duracion_alarma_min": 10.4,
+          "despues_de_quema_min": 4.6,
+          "b_max": 54.4,
+          "ciclos_alarma": 266,
+          "minutos_en_alarma": 10.5,
+          "reingresos": 0
+        },
+        {
+          "quema": "S3",
+          "detectada": true,
+          "inicio_alarma": "2026-09-05 13:23:35",
+          "fin_alarma": "2026-09-05 13:50:46",
+          "duracion_quema_min": 5.0,
+          "duracion_alarma_min": 27.2,
+          "despues_de_quema_min": 22.8,
+          "b_max": 115.2,
+          "ciclos_alarma": 691,
+          "minutos_en_alarma": 27.2,
+          "reingresos": 0
+        },
+        {
+          "quema": "S4",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 00:11:47",
+          "fin_alarma": "2026-09-06 00:44:41",
+          "duracion_quema_min": 3.0,
+          "duracion_alarma_min": 32.9,
+          "despues_de_quema_min": 30.7,
+          "b_max": 142.5,
+          "ciclos_alarma": 836,
+          "minutos_en_alarma": 32.9,
+          "reingresos": 0
+        },
+        {
+          "quema": "S5",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 12:07:00",
+          "fin_alarma": "2026-09-06 12:43:36",
+          "duracion_quema_min": 4.0,
+          "duracion_alarma_min": 36.6,
+          "despues_de_quema_min": 33.6,
+          "b_max": 150.0,
+          "ciclos_alarma": 930,
+          "minutos_en_alarma": 36.6,
+          "reingresos": 0
+        }
+      ],
+      "detectadas": 5,
+      "eventos": 5,
+      "falsas": 1,
+      "min_falsa": 0.1,
+      "lat_min": 35.0,
+      "lat_max": 104.0,
+      "latencias_s": [
+        104,
+        68,
+        35,
+        47,
+        60
+      ],
+      "ciclos_alarma_total": 2941,
+      "minutos_alarma_total": 115.8,
+      "minutos_quema_total": 28.0
+    },
+    "tope_50": {
+      "quemas": [
+        {
+          "quema": "S1",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 14:40:14",
+          "fin_alarma": "2026-09-04 14:47:43",
+          "duracion_quema_min": 9.0,
+          "duracion_alarma_min": 7.5,
+          "despues_de_quema_min": 0.2,
+          "b_max": 50.0,
+          "ciclos_alarma": 191,
+          "minutos_en_alarma": 7.5,
+          "reingresos": 0
+        },
+        {
+          "quema": "S2",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 20:52:08",
+          "fin_alarma": "2026-09-04 21:01:42",
+          "duracion_quema_min": 7.0,
+          "duracion_alarma_min": 9.6,
+          "despues_de_quema_min": 3.7,
+          "b_max": 50.0,
+          "ciclos_alarma": 244,
+          "minutos_en_alarma": 9.6,
+          "reingresos": 0
+        },
+        {
+          "quema": "S3",
+          "detectada": true,
+          "inicio_alarma": "2026-09-05 13:23:35",
+          "fin_alarma": "2026-09-05 13:37:55",
+          "duracion_quema_min": 5.0,
+          "duracion_alarma_min": 14.3,
+          "despues_de_quema_min": 9.9,
+          "b_max": 50.0,
+          "ciclos_alarma": 365,
+          "minutos_en_alarma": 14.4,
+          "reingresos": 0
+        },
+        {
+          "quema": "S4",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 00:11:47",
+          "fin_alarma": "2026-09-06 00:26:26",
+          "duracion_quema_min": 3.0,
+          "duracion_alarma_min": 14.7,
+          "despues_de_quema_min": 12.4,
+          "b_max": 50.0,
+          "ciclos_alarma": 373,
+          "minutos_en_alarma": 14.7,
+          "reingresos": 0
+        },
+        {
+          "quema": "S5",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 12:07:00",
+          "fin_alarma": "2026-09-06 12:23:52",
+          "duracion_quema_min": 4.0,
+          "duracion_alarma_min": 16.9,
+          "despues_de_quema_min": 13.9,
+          "b_max": 50.0,
+          "ciclos_alarma": 429,
+          "minutos_en_alarma": 16.9,
+          "reingresos": 0
+        }
+      ],
+      "detectadas": 5,
+      "eventos": 5,
+      "falsas": 1,
+      "min_falsa": 0.1,
+      "lat_min": 35.0,
+      "lat_max": 104.0,
+      "latencias_s": [
+        104,
+        68,
+        35,
+        47,
+        60
+      ],
+      "ciclos_alarma_total": 1605,
+      "minutos_alarma_total": 63.2,
+      "minutos_quema_total": 28.0
+    },
+    "tope_35": {
+      "quemas": [
+        {
+          "quema": "S1",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 14:40:14",
+          "fin_alarma": "2026-09-04 14:44:46",
+          "duracion_quema_min": 9.0,
+          "duracion_alarma_min": 4.5,
+          "despues_de_quema_min": -2.7,
+          "b_max": 35.0,
+          "ciclos_alarma": 116,
+          "minutos_en_alarma": 4.6,
+          "reingresos": 0
+        },
+        {
+          "quema": "S2",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 20:52:08",
+          "fin_alarma": "2026-09-04 20:58:45",
+          "duracion_quema_min": 7.0,
+          "duracion_alarma_min": 6.6,
+          "despues_de_quema_min": 0.8,
+          "b_max": 35.0,
+          "ciclos_alarma": 163,
+          "minutos_en_alarma": 6.4,
+          "reingresos": 1
+        },
+        {
+          "quema": "S3",
+          "detectada": true,
+          "inicio_alarma": "2026-09-05 13:23:35",
+          "fin_alarma": "2026-09-05 13:34:58",
+          "duracion_quema_min": 5.0,
+          "duracion_alarma_min": 11.4,
+          "despues_de_quema_min": 7.0,
+          "b_max": 35.0,
+          "ciclos_alarma": 233,
+          "minutos_en_alarma": 9.2,
+          "reingresos": 1
+        },
+        {
+          "quema": "S4",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 00:11:47",
+          "fin_alarma": "2026-09-06 00:23:29",
+          "duracion_quema_min": 3.0,
+          "duracion_alarma_min": 11.7,
+          "despues_de_quema_min": 9.5,
+          "b_max": 35.0,
+          "ciclos_alarma": 298,
+          "minutos_en_alarma": 11.7,
+          "reingresos": 0
+        },
+        {
+          "quema": "S5",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 12:07:00",
+          "fin_alarma": "2026-09-06 12:20:55",
+          "duracion_quema_min": 4.0,
+          "duracion_alarma_min": 13.9,
+          "despues_de_quema_min": 10.9,
+          "b_max": 35.0,
+          "ciclos_alarma": 354,
+          "minutos_en_alarma": 13.9,
+          "reingresos": 0
+        }
+      ],
+      "detectadas": 5,
+      "eventos": 5,
+      "falsas": 1,
+      "min_falsa": 0.1,
+      "lat_min": 35.0,
+      "lat_max": 104.0,
+      "latencias_s": [
+        104,
+        68,
+        35,
+        47,
+        60
+      ],
+      "ciclos_alarma_total": 1167,
+      "minutos_alarma_total": 45.9,
+      "minutos_quema_total": 28.0
+    }
+  },
+  "P2": {
+    "sin_tope": {
+      "quemas": [
+        {
+          "quema": "A1",
+          "detectada": true,
+          "inicio_alarma": "2026-08-22 13:18:43",
+          "fin_alarma": "2026-08-22 13:49:37",
+          "duracion_quema_min": 7.6,
+          "duracion_alarma_min": 30.9,
+          "despues_de_quema_min": 24.2,
+          "b_max": 137.2,
+          "ciclos_alarma": 899,
+          "minutos_en_alarma": 30.1,
+          "reingresos": 1
+        },
+        {
+          "quema": "A2",
+          "detectada": true,
+          "inicio_alarma": "2026-08-22 21:14:20",
+          "fin_alarma": "2026-08-22 21:38:15",
+          "duracion_quema_min": 5.5,
+          "duracion_alarma_min": 23.9,
+          "despues_de_quema_min": 18.9,
+          "b_max": 130.6,
+          "ciclos_alarma": 853,
+          "minutos_en_alarma": 23.9,
+          "reingresos": 0
+        }
+      ],
+      "detectadas": 2,
+      "eventos": 2,
+      "falsas": 0,
+      "min_falsa": 0.0,
+      "lat_min": 30.0,
+      "lat_max": 57.0,
+      "latencias_s": [
+        57,
+        30
+      ],
+      "ciclos_alarma_total": 1752,
+      "minutos_alarma_total": 54.0,
+      "minutos_quema_total": 13.1
+    },
+    "tope_50": {
+      "quemas": [
+        {
+          "quema": "A1",
+          "detectada": true,
+          "inicio_alarma": "2026-08-22 13:18:43",
+          "fin_alarma": "2026-08-22 13:36:46",
+          "duracion_quema_min": 7.6,
+          "duracion_alarma_min": 18.1,
+          "despues_de_quema_min": 11.4,
+          "b_max": 50.0,
+          "ciclos_alarma": 452,
+          "minutos_en_alarma": 16.9,
+          "reingresos": 2
+        },
+        {
+          "quema": "A2",
+          "detectada": true,
+          "inicio_alarma": "2026-08-22 21:14:20",
+          "fin_alarma": "2026-08-22 21:27:13",
+          "duracion_quema_min": 5.5,
+          "duracion_alarma_min": 12.9,
+          "despues_de_quema_min": 7.9,
+          "b_max": 50.0,
+          "ciclos_alarma": 300,
+          "minutos_en_alarma": 8.4,
+          "reingresos": 1
+        }
+      ],
+      "detectadas": 2,
+      "eventos": 2,
+      "falsas": 0,
+      "min_falsa": 0.0,
+      "lat_min": 30.0,
+      "lat_max": 57.0,
+      "latencias_s": [
+        57,
+        30
+      ],
+      "ciclos_alarma_total": 752,
+      "minutos_alarma_total": 25.4,
+      "minutos_quema_total": 13.1
+    },
+    "tope_35": {
+      "quemas": [
+        {
+          "quema": "A1",
+          "detectada": true,
+          "inicio_alarma": "2026-08-22 13:18:43",
+          "fin_alarma": "2026-08-22 13:34:21",
+          "duracion_quema_min": 7.6,
+          "duracion_alarma_min": 15.6,
+          "despues_de_quema_min": 8.9,
+          "b_max": 35.0,
+          "ciclos_alarma": 258,
+          "minutos_en_alarma": 7.2,
+          "reingresos": 2
+        },
+        {
+          "quema": "A2",
+          "detectada": true,
+          "inicio_alarma": "2026-08-22 21:14:20",
+          "fin_alarma": "2026-08-22 21:27:13",
+          "duracion_quema_min": 5.5,
+          "duracion_alarma_min": 12.9,
+          "despues_de_quema_min": 7.9,
+          "b_max": 35.0,
+          "ciclos_alarma": 225,
+          "minutos_en_alarma": 6.3,
+          "reingresos": 1
+        }
+      ],
+      "detectadas": 2,
+      "eventos": 2,
+      "falsas": 0,
+      "min_falsa": 0.0,
+      "lat_min": 30.0,
+      "lat_max": 57.0,
+      "latencias_s": [
+        57,
+        30
+      ],
+      "ciclos_alarma_total": 483,
+      "minutos_alarma_total": 13.6,
+      "minutos_quema_total": 13.1
+    }
+  },
+  "P3": {
+    "sin_tope": {
+      "quemas": [
+        {
+          "quema": "S1",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 14:39:48",
+          "fin_alarma": "2026-09-04 15:00:39",
+          "duracion_quema_min": 9.0,
+          "duracion_alarma_min": 20.9,
+          "despues_de_quema_min": 13.2,
+          "b_max": 106.1,
+          "ciclos_alarma": 530,
+          "minutos_en_alarma": 20.9,
+          "reingresos": 0
+        },
+        {
+          "quema": "S2",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 20:52:06",
+          "fin_alarma": "2026-09-04 21:07:53",
+          "duracion_quema_min": 7.0,
+          "duracion_alarma_min": 15.8,
+          "despues_de_quema_min": 9.9,
+          "b_max": 81.0,
+          "ciclos_alarma": 402,
+          "minutos_en_alarma": 15.8,
+          "reingresos": 0
+        },
+        {
+          "quema": "S3",
+          "detectada": true,
+          "inicio_alarma": "2026-09-05 13:23:30",
+          "fin_alarma": "2026-09-05 14:10:09",
+          "duracion_quema_min": 5.0,
+          "duracion_alarma_min": 46.6,
+          "despues_de_quema_min": 42.1,
+          "b_max": 208.2,
+          "ciclos_alarma": 1185,
+          "minutos_en_alarma": 46.7,
+          "reingresos": 0
+        },
+        {
+          "quema": "S4",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 00:11:26",
+          "fin_alarma": "2026-09-06 01:00:19",
+          "duracion_quema_min": 3.0,
+          "duracion_alarma_min": 48.9,
+          "despues_de_quema_min": 46.3,
+          "b_max": 209.4,
+          "ciclos_alarma": 1184,
+          "minutos_en_alarma": 46.6,
+          "reingresos": 1
+        },
+        {
+          "quema": "S5",
+          "detectada": false
+        }
+      ],
+      "detectadas": 4,
+      "eventos": 5,
+      "falsas": 11,
+      "min_falsa": 592.9,
+      "lat_min": 26.0,
+      "lat_max": 78.0,
+      "latencias_s": [
+        78,
+        66,
+        30,
+        26,
+        null
+      ],
+      "ciclos_alarma_total": 18120,
+      "minutos_alarma_total": 714.0,
+      "minutos_quema_total": 28.0
+    },
+    "tope_50": {
+      "quemas": [
+        {
+          "quema": "S1",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 14:39:48",
+          "fin_alarma": "2026-09-04 14:49:35",
+          "duracion_quema_min": 9.0,
+          "duracion_alarma_min": 9.8,
+          "despues_de_quema_min": 2.1,
+          "b_max": 50.0,
+          "ciclos_alarma": 249,
+          "minutos_en_alarma": 9.8,
+          "reingresos": 0
+        },
+        {
+          "quema": "S2",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 20:52:06",
+          "fin_alarma": "2026-09-04 21:01:47",
+          "duracion_quema_min": 7.0,
+          "duracion_alarma_min": 9.7,
+          "despues_de_quema_min": 3.8,
+          "b_max": 50.0,
+          "ciclos_alarma": 247,
+          "minutos_en_alarma": 9.7,
+          "reingresos": 0
+        },
+        {
+          "quema": "S3",
+          "detectada": true,
+          "inicio_alarma": "2026-09-05 13:23:30",
+          "fin_alarma": "2026-09-05 13:38:57",
+          "duracion_quema_min": 5.0,
+          "duracion_alarma_min": 15.4,
+          "despues_de_quema_min": 10.9,
+          "b_max": 50.0,
+          "ciclos_alarma": 393,
+          "minutos_en_alarma": 15.5,
+          "reingresos": 0
+        },
+        {
+          "quema": "S4",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 00:11:26",
+          "fin_alarma": "2026-09-06 00:26:34",
+          "duracion_quema_min": 3.0,
+          "duracion_alarma_min": 15.1,
+          "despues_de_quema_min": 12.6,
+          "b_max": 50.0,
+          "ciclos_alarma": 385,
+          "minutos_en_alarma": 15.2,
+          "reingresos": 0
+        },
+        {
+          "quema": "S5",
+          "detectada": false
+        }
+      ],
+      "detectadas": 4,
+      "eventos": 5,
+      "falsas": 16,
+      "min_falsa": 305.0,
+      "lat_min": 26.0,
+      "lat_max": 78.0,
+      "latencias_s": [
+        78,
+        66,
+        30,
+        26,
+        null
+      ],
+      "ciclos_alarma_total": 7615,
+      "minutos_alarma_total": 300.1,
+      "minutos_quema_total": 28.0
+    },
+    "tope_35": {
+      "quemas": [
+        {
+          "quema": "S1",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 14:39:48",
+          "fin_alarma": "2026-09-04 14:46:37",
+          "duracion_quema_min": 9.0,
+          "duracion_alarma_min": 6.8,
+          "despues_de_quema_min": -0.9,
+          "b_max": 35.0,
+          "ciclos_alarma": 174,
+          "minutos_en_alarma": 6.8,
+          "reingresos": 0
+        },
+        {
+          "quema": "S2",
+          "detectada": true,
+          "inicio_alarma": "2026-09-04 20:52:06",
+          "fin_alarma": "2026-09-04 20:58:50",
+          "duracion_quema_min": 7.0,
+          "duracion_alarma_min": 6.7,
+          "despues_de_quema_min": 0.8,
+          "b_max": 35.0,
+          "ciclos_alarma": 172,
+          "minutos_en_alarma": 6.8,
+          "reingresos": 0
+        },
+        {
+          "quema": "S3",
+          "detectada": true,
+          "inicio_alarma": "2026-09-05 13:23:30",
+          "fin_alarma": "2026-09-05 13:36:00",
+          "duracion_quema_min": 5.0,
+          "duracion_alarma_min": 12.5,
+          "despues_de_quema_min": 8.0,
+          "b_max": 35.0,
+          "ciclos_alarma": 308,
+          "minutos_en_alarma": 12.2,
+          "reingresos": 1
+        },
+        {
+          "quema": "S4",
+          "detectada": true,
+          "inicio_alarma": "2026-09-06 00:11:26",
+          "fin_alarma": "2026-09-06 00:23:36",
+          "duracion_quema_min": 3.0,
+          "duracion_alarma_min": 12.2,
+          "despues_de_quema_min": 9.6,
+          "b_max": 35.0,
+          "ciclos_alarma": 310,
+          "minutos_en_alarma": 12.2,
+          "reingresos": 0
+        },
+        {
+          "quema": "S5",
+          "detectada": false
+        }
+      ],
+      "detectadas": 4,
+      "eventos": 5,
+      "falsas": 18,
+      "min_falsa": 228.2,
+      "lat_min": 26.0,
+      "lat_max": 78.0,
+      "latencias_s": [
+        78,
+        66,
+        30,
+        26,
+        null
+      ],
+      "ciclos_alarma_total": 5363,
+      "minutos_alarma_total": 211.3,
+      "minutos_quema_total": 28.0
+    }
+  }
+}
