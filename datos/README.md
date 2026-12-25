@@ -31,9 +31,11 @@ Notas:
 | Archivo | Programa | Fecha | Ciclos |
 |---|---|---|---|
 | `mediciones/medicion_inferencia_2026-12-25.log` | `sensor_inferencia_medicion` | 25/12/2026, unos 15 min | 343 (se descarta el primero) |
+| `mediciones/medicion_registro_2026-12-25.log` | `sensor_recoleccion_medicion` | 25/12/2026, unos 12 min | 301 (el primero no tiene período) |
 
-Salida del monitor serie (`pio device monitor -f log2file`), con una línea `MED` por ciclo y un resumen
-`RES` cada 100 ciclos. El primer ciclo registrado coincidió con la conexión del monitor y dura 2,0 s más
+Salida del monitor serie (`pio device monitor -f log2file`), con una línea `MED` (detección) o `MEDR`
+(registro) por ciclo y un resumen `RES` o `RESR` cada 100 ciclos. El ciclo del programa de registro dura
+2,363 s, igual que el intervalo medio de la campaña de septiembre. En el registro de detección, el primer ciclo coincidió con la conexión del monitor y dura 2,0 s más
 que los demás; `analisis/08_tiempos_firmware.py` lo descarta. La última línea quedó incompleta al
 detener el monitor y se ignora. Desde el ciclo 331 el tiempo de inferencia aumenta unos 3 µs porque
 termina la estabilización de 15 min y el integrador empieza a aplicar la regla de decisión.
