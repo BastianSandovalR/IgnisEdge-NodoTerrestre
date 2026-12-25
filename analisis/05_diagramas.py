@@ -145,7 +145,7 @@ def arquitectura(nombre):
         ax.text(x + 0.1, 2.53, t, ha="left", va="center", fontsize=10, fontweight="bold", color=TINTA)
         ax.add_patch(FancyBboxPatch((x + 0.1, 0.15), 2.75, 2.17, boxstyle="round,pad=0,rounding_size=0.06",
                                     fc="none", ec=GRIS, lw=0.8, ls="--"))
-        ax.text(x + 2.78, 2.2, "Heltec WiFi LoRa 32 V3", ha="right", va="center", fontsize=7.8, color=TINTA2)
+        ax.text(x + 2.78, 2.2, "Heltec WiFi LoRa 32 V4", ha="right", va="center", fontsize=7.8, color=TINTA2)
         # ESP32-S3 con los programas que ejecuta
         _caja(ax, x + 0.27, 1.02, 1.3, 0.95, "ESP32-S3", prog, tam=7.6)
         # OLED por I2C

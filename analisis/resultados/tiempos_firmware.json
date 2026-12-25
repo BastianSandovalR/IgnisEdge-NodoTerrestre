@@ -1,0 +1,171 @@
+{
+  "deteccion": {
+    "archivo": "medicion_inferencia_2026-12-25.log",
+    "ciclos": 342,
+    "errores_lectura": 0,
+    "ciclos_descartados": [
+      {
+        "n": 13,
+        "periodo_ms": 4653.998
+      }
+    ],
+    "n_primero": 14,
+    "n_ultimo": 355,
+    "periodo_ms": {
+      "n": 342,
+      "media": 2654.0047982456144,
+      "de": 0.10054142402078253,
+      "min": 2653.631,
+      "p95": 2654.009,
+      "max": 2655.594
+    },
+    "lectura_us": {
+      "n": 342,
+      "media": 370803.26023391815,
+      "de": 36.822943216956425,
+      "min": 370389.0,
+      "p95": 370814.95,
+      "max": 370821.0
+    },
+    "inferencia_us": {
+      "n": 342,
+      "media": 43.40350877192982,
+      "de": 1.8994641855020429,
+      "min": 41.0,
+      "p95": 46.0,
+      "max": 51.0
+    },
+    "tx_us": {
+      "n": 342,
+      "media": 4.383040935672515,
+      "de": 0.6650505182824411,
+      "min": 3.0,
+      "p95": 5.0,
+      "max": 6.0
+    },
+    "pantalla_us": {
+      "n": 342,
+      "media": 25969.190058479533,
+      "de": 14.275529808599687,
+      "min": 25945.0,
+      "p95": 25991.0,
+      "max": 26016.0
+    },
+    "sombra_us": {
+      "n": 342,
+      "media": 2256987.125730994,
+      "de": 105.73723300937444,
+      "min": 2256912.0,
+      "p95": 2257008.0,
+      "max": 2258913.0
+    },
+    "suma_etapas_ms": 2653.8073625730995,
+    "ciclos_con_alarma": 0,
+    "inferencia_us_sin_alarma": {
+      "n": 342,
+      "media": 43.40350877192982,
+      "de": 1.8994641855020429,
+      "min": 41.0,
+      "p95": 46.0,
+      "max": 51.0
+    },
+    "ciclo_fin_estabilizacion": 331,
+    "inferencia_us_antes_estabilizacion": {
+      "n": 317,
+      "media": 43.126182965299684,
+      "de": 1.650616188537117,
+      "min": 41.0,
+      "p95": 45.0,
+      "max": 51.0
+    },
+    "inferencia_us_despues_estabilizacion": {
+      "n": 25,
+      "media": 46.92,
+      "de": 1.2220201853215573,
+      "min": 44.0,
+      "p95": 48.0,
+      "max": 49.0
+    }
+  },
+  "registro": {
+    "archivo": "medicion_registro_2026-12-25.log",
+    "ciclos": 300,
+    "errores_lectura": 0,
+    "ciclos_descartados": [
+      {
+        "n": 1,
+        "periodo_ms": 0.0
+      }
+    ],
+    "n_primero": 2,
+    "n_ultimo": 301,
+    "periodo_ms": {
+      "n": 300,
+      "media": 2363.012216666667,
+      "de": 0.11177950878480468,
+      "min": 2362.981,
+      "p95": 2363.011,
+      "max": 2364.655
+    },
+    "lectura_us": {
+      "n": 300,
+      "media": 370767.7233333333,
+      "de": 47.30694040968309,
+      "min": 370750.0,
+      "p95": 370769.0,
+      "max": 371372.0
+    },
+    "tx_us": {
+      "n": 300,
+      "media": 290954.38666666666,
+      "de": 6.73113533006588,
+      "min": 290939.0,
+      "p95": 290965.0,
+      "max": 290969.0
+    },
+    "pantalla_us": {
+      "n": 300,
+      "media": 25927.28,
+      "de": 6.7740603021074905,
+      "min": 25915.0,
+      "p95": 25944.0,
+      "max": 25949.0
+    },
+    "sombra_us": {
+      "n": 300,
+      "media": 1675132.7633333334,
+      "de": 10.515189946974745,
+      "min": 1675083.0,
+      "p95": 1675144.0,
+      "max": 1675149.0
+    },
+    "suma_etapas_ms": 2362.782153333333
+  },
+  "intervalos_campanas": {
+    "agosto": {
+      "media_s": 1.7238115934155485,
+      "media_sin_cortes_s": 1.6838173641283634,
+      "cortes_mayores_10s": 202,
+      "conteo": {
+        "0": 9,
+        "1": 29021,
+        "2": 62801,
+        "3": 1,
+        "4": 1
+      },
+      "intervalos_de_un_mensaje_perdido": 2
+    },
+    "septiembre": {
+      "media_s": 2.363976275110378,
+      "media_sin_cortes_s": 2.363976275110378,
+      "cortes_mayores_10s": 0,
+      "conteo": {
+        "0": 2,
+        "2": 62086,
+        "3": 35529,
+        "5": 2
+      },
+      "intervalos_de_un_mensaje_perdido": 2
+    }
+  }
+}
