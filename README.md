@@ -67,7 +67,8 @@ python analisis/04_figuras.py           # Figuras 4.1 a 4.5
 python analisis/05_diagramas.py         # Figuras 3.1, 3.2 y 3.5 (requiere Graphviz: comando dot)
 python analisis/06_analisis_complementario.py  # cortes, presión, correlación, sensibilidad y ablación (Tablas 3.5, 4.9 y 4.10)
 python analisis/07_duracion_alarmas.py         # duración de la alarma por quema y efecto de acotar el acumulador (Tabla 4.5)
-python analisis/08_tiempos_firmware.py registro.txt  # período del ciclo y tiempo de inferencia medidos en el hardware
+python analisis/08_tiempos_firmware.py --estabilizacion=331 datos/mediciones/medicion_inferencia_2026-12-25.log
+                                        # período del ciclo, tiempo de inferencia e intervalos de las campañas (Tabla 3.7)
 python pruebas/sil/comparar.py          # verificación SIL (requiere g++); termina con error si la concordancia < 99,9 %
 ```
 

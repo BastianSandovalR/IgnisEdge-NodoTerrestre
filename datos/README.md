@@ -15,10 +15,25 @@ Columnas: `Timestamp` (hora local del servidor, resolución de 1 s), `Temperatur
 Notas:
 
 - El período nominal del firmware es 1,5 s, pero el intervalo medio entre registros fue 1,72 s
-  (agosto) y 2,36 s (septiembre). Los mensajes no están numerados.
+  (agosto) y 2,36 s (septiembre). Los mensajes no están numerados. En septiembre solo hay intervalos
+  de 2 y 3 s (y dos de 5 s), es decir, un ciclo constante de unos 2,36 s sin pérdidas apreciables; la
+  medición de `mediciones/` muestra que el ciclo se alarga porque la biblioteca del sensor espera el
+  doble de la duración de cada lectura (memoria, Secciones 3.5.1 y 3.7.2).
 - El archivo de septiembre tiene un salto de una hora por el inicio del horario de verano
   (06/09/2026); `analisis/ignisedge/datos.py` lo corrige al cargarlo.
 - Las ventanas de las quemas y la perturbación del vehículo (04/09/2026 10:35 a 10:45) están en
   `analisis/ignisedge/datos.py`. Provienen de la bitácora de terreno, con límites ajustados
   inspeccionando la resistencia de gas y su varianza.
 - El archivo de Concepción conserva solo los primeros minutos de la prueba de control negativo.
+
+## Mediciones de tiempos en el nodo
+
+| Archivo | Programa | Fecha | Ciclos |
+|---|---|---|---|
+| `mediciones/medicion_inferencia_2026-12-25.log` | `sensor_inferencia_medicion` | 25/12/2026, unos 15 min | 343 (se descarta el primero) |
+
+Salida del monitor serie (`pio device monitor -f log2file`), con una línea `MED` por ciclo y un resumen
+`RES` cada 100 ciclos. El primer ciclo registrado coincidió con la conexión del monitor y dura 2,0 s más
+que los demás; `analisis/08_tiempos_firmware.py` lo descarta. La última línea quedó incompleta al
+detener el monitor y se ignora. Desde el ciclo 331 el tiempo de inferencia aumenta unos 3 µs porque
+termina la estabilización de 15 min y el integrador empieza a aplicar la regla de decisión.
