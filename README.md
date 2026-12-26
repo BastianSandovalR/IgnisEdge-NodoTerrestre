@@ -22,6 +22,7 @@ gas y drones equipados con cámara térmica. Este repositorio contiene la capa t
 | `firmware/src/sensor_inferencia/` | Nodo sensor con el detector (`mahalanobis_model.h` contiene el modelo). |
 | `firmware/src/pasarela_inferencia/` | Gateway del modo de detección (salida JSON). |
 | `firmware/src/sensor_recoleccion/` | Nodo sensor del modo de registro (transmite cada lectura cruda). |
+| `firmware/src/sensor_recoleccion_agosto/` | Versión anterior del programa de registro, usada en la campaña de agosto (sin lectura en sombra). Solo como registro. |
 | `firmware/src/pasarela_recoleccion/` | Gateway del modo de registro. |
 | `firmware/src/*_medicion/` | Copias de los programas del nodo sensor que miden con `micros()` el período del ciclo y el tiempo de cada etapa, sin cambiar su lógica. |
 | `datos/crudos/` | Registros CSV de las campañas (ver `datos/README.md`). |
@@ -47,14 +48,14 @@ pio device monitor -b 115200
 Conexiones del BME688: SDA → GPIO 4, SCL → GPIO 5, 3,3 V y GND (dirección I²C 0x76).
 La pantalla OLED y el SX1262 vienen integrados en la placa.
 
-Uso de memoria (`pio run`, espressif32 8.0.0):
+Uso de memoria (`pio run`, espressif32 8.0.0 con Arduino-ESP32 3.3.12):
 
 | Programa | RAM | Flash |
 |---|---|---|
-| `sensor_inferencia` | 24.752 B (7,6%) | 424.048 B (12,7%) |
-| `sensor_recoleccion` | 24.584 B (7,5%) | 417.400 B (12,5%) |
-| `pasarela_inferencia` | 24.432 B (7,5%) | 397.756 B (11,9%) |
-| `pasarela_recoleccion` | 24.432 B (7,5%) | 395.716 B (11,8%) |
+| `sensor_inferencia` | 24.744 B (7,6%) | 335.236 B (10,0%) |
+| `sensor_recoleccion` | 24.584 B (7,5%) | 333.752 B (10,0%) |
+| `pasarela_inferencia` | 24.432 B (7,5%) | 326.112 B (9,8%) |
+| `pasarela_recoleccion` | 24.432 B (7,5%) | 324.944 B (9,7%) |
 
 ## Reproducir los resultados de la memoria
 
