@@ -139,15 +139,17 @@ if __name__ == "__main__":
     # ---- Figura 4.5: probabilidad de recepción sin colisión frente al número de nodos
     est = json.load(open(RES / "estadisticas.json", encoding="utf-8"))
     ev = json.load(open(RES / "evaluacion.json", encoding="utf-8"))
-    g_lect = est["lora"]["ocupacion_un_nodo"]
     r = [x for x in ev["resultados"] if x["detector"] == "Mahalanobis" and x["entrenamiento"] == "septiembre"
          and x["evaluacion"] == "septiembre"][0]
     horas = r["horas"]
+    # Ocupación media de un nodo en la campaña de septiembre, como en la tabla de volumen de transmisiones:
+    # todas las lecturas registradas (cadencia efectiva de la campaña) o solo las alertas del firmware evaluado.
+    g_lect = r["observaciones"] * est["lora"]["toa_lectura_ms"] / 1000 / (horas * 3600)
     g_alerta = r["transmisiones_firmware"] * est["lora"]["toa_alerta_ms"] / 1000 / (horas * 3600)
     n = np.arange(1, 21)
     fig, ax = plt.subplots(figsize=(4.7, 2.5))
     ax.plot(n, 100 * np.exp(-2 * g_lect * (n - 1)), color=NARANJA, lw=2, marker="o", ms=3.5,
-            label="Transmisión de todas las lecturas (cada 1,5 s)")
+            label="Transmisión de todas las lecturas (modo de registro)")
     ax.plot(n, 100 * np.exp(-2 * g_alerta * (n - 1)), color=AZUL, lw=2, marker="o", ms=3.5,
             label="Transmisión solo de alertas (firmware evaluado)")
     ax.set_xlabel("Número de nodos que comparten el canal")
