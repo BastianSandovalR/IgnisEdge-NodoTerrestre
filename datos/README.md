@@ -18,7 +18,9 @@ Notas:
   (agosto) y 2,36 s (septiembre). Los mensajes no están numerados. En septiembre solo hay intervalos
   de 2 y 3 s (y dos de 5 s), es decir, un ciclo constante de unos 2,36 s sin pérdidas apreciables; la
   medición de `mediciones/` muestra que el ciclo se alarga porque la biblioteca del sensor espera el
-  doble de la duración de cada lectura (memoria, Secciones 3.5.1 y 3.7.2).
+  doble de la duración de cada lectura (memoria, Secciones 3.5.1 y 3.7.2). En agosto se usó una versión
+  anterior, `firmware/src/sensor_recoleccion_agosto` (sin lectura en sombra y con `delay(1000)`), cuyo ciclo
+  de unos 1,68 s explica el intervalo de esa campaña fuera de los cortes.
 - El archivo de septiembre tiene un salto de una hora por el inicio del horario de verano
   (06/09/2026); `analisis/ignisedge/datos.py` lo corrige al cargarlo.
 - Las ventanas de las quemas y la perturbación del vehículo (04/09/2026 10:35 a 10:45) están en
